@@ -2,7 +2,7 @@
 
 I’m a full-stack software engineer with about two years of experience. In my current role, I work on three applications for U.S. federal agency clients, including the Department of Veterans Affairs (VA) and the Environmental Protection Agency (EPA).
 
-Punjab, Pakistan · [Connect on LinkedIn](https://www.linkedin.com/in/arham-shafi-61224123b/)
+[Connect on LinkedIn](https://www.linkedin.com/in/arham-shafi-61224123b/)
 
 ## Side projects
 
