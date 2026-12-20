@@ -4,6 +4,13 @@ I’m a full-stack software engineer with about two years of experience. In my c
 
 [Connect on LinkedIn](https://www.linkedin.com/in/arham-shafi-61224123b/)
 
+## Open Source Contributions
+
+Two problems I investigated in GitHub Discussions.
+
+- [FastAPI #16979](https://github.com/fastapi/fastapi/discussions/16979#discussioncomment-20534518) — I showed how to override a dependency for a single pytest test and automatically restore the previous override afterward.
+- [HTTPX #3953](https://github.com/encode/httpx/discussions/3953#discussioncomment-20537674) — I reproduced a multipart upload length mismatch with a text-mode `SpooledTemporaryFile` and showed why a proposed fix missed it.
+
 ## Side projects
 
 Outside of work, I build backend systems and AI applications. Here are six of my personal projects.
